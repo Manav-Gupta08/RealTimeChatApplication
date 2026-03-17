@@ -1,0 +1,42 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+# OS Files (Mac / Windows)
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build / Temp
+*.class
+*.jar
+*.war
+*.ear
+
+# Environment / Secrets
+.env
+*.env
